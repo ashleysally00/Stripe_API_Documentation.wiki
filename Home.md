@@ -4,11 +4,13 @@ This part of Ashley's technical writing portfolio. Ashley is not affiliated with
 
 ## Introduction
 
-What is Stripe? Is it a REST API? Who is this API for? What can it be used for?
+Stripe is an online payment processing and commerce solution for internet businesses. The Stripe API is designed for developers who want to integrate Stripe into their online stores or applications. Stripe is a REST or RESTful API. It uses a single object to track each step of a payment to see what happens next. 
 
 ## How to Connect to the Stripe API
 
 To connect to the Stripe API, you need to use the Stripe base URL. You also need to register for an account on https://stripe.com/.
 
 # How to Authenticate to the Stripe API
+
+The Stripe API accepts the following types of authentication;
 
