@@ -12,7 +12,7 @@ To connect to the Stripe API, you need to connect to use the https://api.stripe.
 
 # How to Authenticate to the Stripe API
 
-To authenticate the Stripe API, you need to go to your stripe account to get your API key. Go to the top dashboard. In the search box, type in *API key*. 
+To authenticate the Stripe API, you need to go to your Stripe account to get your API key. Go to the top dashboard. In the search box, type in *API key*. You will see the search result for *developers' API keys*. Reveal your key and then click on the text to copy the key. 
 
 The Stripe API accepts the following types of authentication;
 
