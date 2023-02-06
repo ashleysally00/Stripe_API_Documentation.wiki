@@ -20,5 +20,13 @@ Create a new variable called secret_key.Paste your secret key that you copied in
 
 ## Requests and Responses of the Stripe API
 
+what are the requests you can send and what responses you can expect?
+
+## Functionality 
+
+what you can do with this particular API
+
+You can use the Stripe API to check balances, work with customers, deal with disputes, 
+
 
 
