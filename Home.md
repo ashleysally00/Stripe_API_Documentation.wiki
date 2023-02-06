@@ -24,8 +24,6 @@ what are the requests you can send and what responses you can expect?
 
 ## Functionality 
 
-what you can do with this particular API
-
 You can use the Stripe API to create and check transactions. You may have an online store where a customer can make charge using a credit card. You can use the Stripe API to check the balance on the credit card to make sure the card has a high enough for to successfully complete the purchase. If there is not enough money on the card, the Stripe API will  reject the charge before the purchase completes.
 
 
