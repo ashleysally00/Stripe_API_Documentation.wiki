@@ -77,7 +77,7 @@ const balance = await stripe.balance.retrieve();
 
 ## Responses
 
-The Stripe ApI returns JSON-encoded responses. Responses will return standard codes.
+Responses will return standard codes.
 
 
 | HTTP Status Code Summary | |
