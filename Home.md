@@ -43,7 +43,8 @@ As a developer using the Stripe API, you can:
 You can use the balance request to find out what balance is available on a credit card.
 
 Endpoints for this operation:
-* GET /v1/balance
+
+GET /v1/balance
 
 const stripe = require('stripe')('sk_test_51MY95dBV6003Txg4A5liOQBp9s4zGhcnTun0FzlTmjXAsoBbqb3Iq3jrVS0ZZNZmKtoZlJwTeV0IrP404GzLnyEG005QDXgJ8G');
 
