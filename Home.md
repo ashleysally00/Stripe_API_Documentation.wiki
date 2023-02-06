@@ -23,9 +23,9 @@ Note: You will end up inside your Stripe profile.
 
 ## What Types of Authentication?
 
-The Stripe API accepts several different types. If you want to use "bearer token", start typing "bearer token" into the authentication box. 
+The Stripe API accepts several different types of authentication. If you want to use "bearer token", start typing "bearer token" into the authentication box. 
 
-Create a new variable called secret_key.Paste your secret key that you copied in and use it as the value for the new variable secret_key. For authorization, choose "Bearer Token." As the token, type: {{secret_key}}.
+Create a new variable called secret_key. Paste your secret key that you copied in and use it as the value for the new variable secret_key. For authorization, choose "Bearer Token." As the token, type: {{secret_key}}.
 
 ## Requests and Responses of the Stripe API
 
