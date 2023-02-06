@@ -87,5 +87,7 @@ The Stripe API returns JSON-encoded responses. Responses will return standard co
 | 401 - Unauthorized | No valid API key provided |
 
 
+[https://app.swaggerhub.com/apis/ASHLEYSALLY00_1/Ashley/1.0.0](https://app.swaggerhub.com/apis/ASHLEYSALLY00_1/Ashley/1.0.0)
+
 
 
