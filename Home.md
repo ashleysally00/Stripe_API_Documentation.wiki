@@ -50,9 +50,4 @@ You can use the balance request to check the available amount on a customer's cr
 
 
 
-Parameters: 
-
-parameter1 - 
-
-
 
