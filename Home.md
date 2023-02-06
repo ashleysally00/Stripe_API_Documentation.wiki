@@ -27,7 +27,8 @@ The Stripe API uses these secret API keys for authentication. Your API key is pr
 
 ## Requests and Responses of the Stripe API
 
-The Stripe API lets you send form-encoded request bodies. The Stripe API sends POST requests from the web form element using key-value pairs. It returns JSON-encoded responses.
+The Stripe API lets you send form-encoded request bodies. The Stripe API sends POST requests from the web form element using key-value pairs. It returns JSON-encoded responses. Some responses you might get are 
+
 
 To create a new product, you can start by making a single API request in the Command Line:
 
@@ -43,9 +44,16 @@ You should see this response:
 
 ## Functionality 
 
-### What Can You Do with the Stripe API?
+What can one do using the Stripe API?
 
-You can use the Stripe API to create and check transactions. If you have an online store and a customer tries to make a purchase using a credit card, you can use the Stripe API to check the credit card to see if it will cover the price of the purchase. If not, the Stripe API will reject the charge before the purchase is completed.
+As a developer using the Stripe API, you can:
+
+ * Check the balance on a credit card
+ * Settle disputes
+
+## Balance
+
+You can use the balance request to check the available amount on a credit card to make sure it can cover the price of a charge before it goes through. 
 
 
 
