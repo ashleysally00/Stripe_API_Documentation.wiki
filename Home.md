@@ -16,10 +16,8 @@ To connect to the Stripe API, you need to connect to https://api.stripe.com base
 2. Go to the dashboard. 
 3. Type *API keys* into the search box.
 4. Click on *Developers > API keys*. 
-
-Note: You will end up inside your Stripe profile. 
-1. Press the button to reveal your secret key. 
-2. Click on the text to copy the key. 
+5. Press the button to reveal your secret key. 
+6. Click on the text to copy the key. 
 
 Your personal key authenticates you to Stripe so you can use the API. The Node.JS library will then automatically send this key in each request.
 
