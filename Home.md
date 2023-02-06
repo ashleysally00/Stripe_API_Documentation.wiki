@@ -31,9 +31,13 @@ The Stripe API lets you send form-encoded request bodies. The Stripe API sends P
 
 The Stripe ApI returns JSON-encoded responses. Responses will return standard codes.
 
-Some responses you might get are 
-* 200: OK
-* 400 - Bad Request
+
+| HTTP Status Code Summary | Description |
+ --- | ---
+| 200 - OK | Everything worked as expected. |
+| 400 - Bad Request | The request was unacceptable, often due to missing a required parameter |
+| 401 - Unauthorized | No valid API key provided |
+
 
 ## Functionality 
 
