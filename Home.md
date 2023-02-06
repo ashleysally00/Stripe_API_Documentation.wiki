@@ -29,7 +29,19 @@ Create a new variable called secret_key. Paste your secret key that you copied i
 
 ## Requests and Responses of the Stripe API
 
-The Stripe API is organized around standard RESTful conventions. It uses the standard HTTP requests and responses with predicable resource-oriented URLs. 
+The Stripe API lets you send form-encoded request bodies. The Stripe API sends POST requests from the web form element using key-value pairs. It returns JSON-encoded responses.
+
+To create a new product, you can start by making a single API request in the Command Line:
+
+stripe products create \
+--name="My First Product" \
+--description="Created with the Stripe CLI"
+
+You should see this response:
+
+{
+  "id": "prod_LTenIrmp8Q67sa",
+  "object": "product",
 
 ## Functionality 
 
