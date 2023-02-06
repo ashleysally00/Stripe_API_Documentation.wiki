@@ -27,16 +27,6 @@ Your personal key authenticates you to Stripe so you can use the API. The Node.J
 
 The Stripe API lets you send form-encoded request bodies. The Stripe API sends POST requests from the web form element using key-value pairs. 
 
-## Responses
-
-The Stripe ApI returns JSON-encoded responses. Responses will return standard codes.
-
-
-| HTTP Status Code Summary | |
- --- | ---
-| 200 - OK | Everything worked as expected. |
-| 400 - Bad Request | The request was unacceptable, often due to missing a required parameter |
-| 401 - Unauthorized | No valid API key provided |
 
 
 ## Functionality 
@@ -51,6 +41,24 @@ As a developer using the Stripe API, you can:
 ## Balance
 
 You can use the balance request to find out what balance is available on a credit card.
+
+GET /v1/balance
+
+const stripe = require('stripe')('sk_test_51MY95dBV6003Txg4A5liOQBp9s4zGhcnTun0FzlTmjXAsoBbqb3Iq3jrVS0ZZNZmKtoZlJwTeV0IrP404GzLnyEG005QDXgJ8G');
+
+const balance = await stripe.balance.retrieve();
+
+## Responses
+
+The Stripe ApI returns JSON-encoded responses. Responses will return standard codes.
+
+
+| HTTP Status Code Summary | |
+ --- | ---
+| 200 - OK | Everything worked as expected. |
+| 400 - Bad Request | The request was unacceptable, often due to missing a required parameter |
+| 401 - Unauthorized | No valid API key provided |
+
 
 
 
