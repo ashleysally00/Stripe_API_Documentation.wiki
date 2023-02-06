@@ -35,7 +35,7 @@ The Stripe API is organized around standard RESTful conventions. It uses the sta
 
 ### What Can You Do with the Stripe API?
 
-You can use the Stripe API to create and check transactions. If you have an online store and a customer tries to make a purchase using a credit card, you can use the Stripe API to check the credit card and see if it will cover the price of the purchase. If not, the Stripe API will reject the charge before the purchase is completed.
+You can use the Stripe API to create and check transactions. If you have an online store and a customer tries to make a purchase using a credit card, you can use the Stripe API to check the credit card to see if it will cover the price of the purchase. If not, the Stripe API will reject the charge before the purchase is completed.
 
 
 
