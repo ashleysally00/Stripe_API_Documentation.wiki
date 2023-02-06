@@ -23,12 +23,11 @@ Note: You will end up inside your Stripe profile.
 
 ## Authentication?
 
-The Stripe API uses these secret API keys for authentication. Your API key is private and should not be shared with anyone in places like Github or when using client-side code. You can use your API key by putting it into the initial setup of Stripe. You paste your copied API key into the box. The NodeJS library will automatically send your key in each request. 
+Use your API key by setting it in the initial setup of Stripe. The Node.JS library will then automatically send this key in each request.
 
 ## Requests and Responses of the Stripe API
 
 The Stripe API lets you send form-encoded request bodies. The Stripe API sends POST requests from the web form element using key-value pairs. It returns JSON-encoded responses. Some responses you might get are 
-
 
 To create a new product, you can start by making a single API request in the Command Line:
 
