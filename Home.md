@@ -50,8 +50,7 @@ As a developer using the Stripe API, you can:
 
 ## Balance
 
-You can use the balance request to check the available amount on a customer's credit card to make sure it can cover the price of a charge before it goes through. 
-
+You can use the balance request to find out what balance is available on a credit card.
 
 
 
