@@ -23,21 +23,17 @@ Note: You will end up inside your Stripe profile.
 
 Your personal key authenticates you to Stripe so you can use the API. The Node.JS library will then automatically send this key in each request.
 
-## Requests and Responses of the Stripe API
+## Requests 
 
-The Stripe API lets you send form-encoded request bodies. The Stripe API sends POST requests from the web form element using key-value pairs. It returns JSON-encoded responses. Some responses you might get are 
+The Stripe API lets you send form-encoded request bodies. The Stripe API sends POST requests from the web form element using key-value pairs. 
 
-To create a new product, you can start by making a single API request in the Command Line:
+## Responses
 
-stripe products create \
---name="My First Product" \
---description="Created with the Stripe CLI"
+The Stripe ApI returns JSON-encoded responses. Responses will return standard codes.
 
-You should see this response:
-
-{
-  "id": "prod_LTenIrmp8Q67sa",
-  "object": "product",
+Some responses you might get are 
+* 200: OK
+* 400 - Bad Request
 
 ## Functionality 
 
@@ -52,11 +48,7 @@ As a developer using the Stripe API, you can:
 
 You can use the balance request to check the available amount on a customer's credit card to make sure it can cover the price of a charge before it goes through. 
 
-## Responses
 
-Responses will return standard codes.
-
-Response Code 200: OK
 
 Parameters: 
 
