@@ -46,9 +46,36 @@ Endpoints for this operation:
 
 GET /v1/balance
 
+Response: 
+```
+
+{
+  "object": "balance",
+  "available": [
+    {
+      "amount": 0,
+      "currency": "usd",
+      "source_types": {
+        "card": 0
+      }
+    }
+  ],
+  "livemode": false,
+  "pending": [
+    {
+      "amount": 0,
+      "currency": "usd",
+      "source_types": {
+        "card": 0
+      }
+    }
+  ]
+```
+```
 const stripe = require('stripe')('sk_test_51MY95dBV6003Txg4A5liOQBp9s4zGhcnTun0FzlTmjXAsoBbqb3Iq3jrVS0ZZNZmKtoZlJwTeV0IrP404GzLnyEG005QDXgJ8G');
 
 const balance = await stripe.balance.retrieve();
+```
 
 ## Responses
 
