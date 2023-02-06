@@ -86,6 +86,7 @@ The Stripe API returns JSON-encoded responses. Responses will return standard co
 | 400 - Bad Request | The request was unacceptable, often due to missing a required parameter |
 | 401 - Unauthorized | No valid API key provided |
 
+Link to SwaggerUI
 
 [https://app.swaggerhub.com/apis/ASHLEYSALLY00_1/Ashley/1.0.0](https://app.swaggerhub.com/apis/ASHLEYSALLY00_1/Ashley/1.0.0)
 
