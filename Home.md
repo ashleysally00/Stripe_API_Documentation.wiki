@@ -21,11 +21,9 @@ Note: You will end up inside your Stripe profile.
 1. Press the button to reveal your secret key. 
 2. Click on the text to copy the key. 
 
-## What Types of Authentication?
+## Authentication?
 
-The Stripe API accepts several different types of authentication. If you want to use "bearer token", start typing "bearer token" into the authentication box. 
-
-Create a new variable called secret_key. Paste your secret key that you copied in and use it as the value for the new variable secret_key. For authorization, choose "Bearer Token." As the token, type: {{secret_key}}.
+The Stripe API uses these secret API keys for authentication. Your API key is private and should not be shared with anyone in places like Github or when using client-side code. You can use your API key by putting it into the initial setup of Stripe. You paste your copied API key into the box. The NodeJS library will automatically send your key in each request. 
 
 ## Requests and Responses of the Stripe API
 
