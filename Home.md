@@ -29,11 +29,13 @@ Create a new variable called secret_key.Paste your secret key that you copied in
 
 ## Requests and Responses of the Stripe API
 
-what are the requests you can send and what responses you can expect?
+The Stripe API is organized around standard RESTful conventions. It uses the standard HTTP requests and responses with predicable resource-oriented URLs. 
 
 ## Functionality 
 
-You can use the Stripe API to create and check transactions. You may have an online store where a customer can make charge using a credit card. You can use the Stripe API to check the balance on the credit card to make sure the card has a high enough for to successfully complete the purchase. If there is not enough money on the card, the Stripe API will  reject the charge before the purchase completes.
+### What can you do with the Stripe API?
+
+You can use the Stripe API to create and check transactions. If you have an online store and a customer tries to make a purchase using a credit card, you can use the Stripe API to check the credit card balance to see if there is enough money on it to cover the price. If not, the Stripe API will reject the charge before the purchase is completed.
 
 
 
