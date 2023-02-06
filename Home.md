@@ -8,10 +8,17 @@ Stripe is an online payment processing and commerce solution for internet busine
 
 ## How to Connect to the Stripe API
 
-To connect to the Stripe API, you need to connect to use the https://api.stripe.com base URL. You also need to register for an account at https://stripe.com/.
+To connect to the Stripe API, you need to connect to https://api.stripe.com base URL. You also need to register for an account at https://stripe.com/.
 
 # How to Authenticate to the Stripe API
+
 Log into your Stripe account to get your API key. Go to the top dashboard. In the search box, type in *API keys*. You will see the search result for *Developers > API keys*. Click on it. You will end up in your Stripe profile where you can find your secret key. When you are ready to use it, press the button to reveal your secret key. Then click on the text to copy the key. 
 
-The Stripe API accepts several type of authentication. Start typing the authentication type you want into the box. Then choose from the dropdown list. To use *bearer token* choose it from the list. Then type 
+The Stripe API accepts several type of authentication. If you want to use "bearer token", start typing "bearer token" into the authentication box. Then choose it from the dropdown list. To use *bearer token* choose it from the list. Select it and then move down to the token itself. Choose the functions secret key. 
+
+Create a new variable called secret_key.Paste your secret key that you copied in and use it as the value for the new variable secret_key. For authorization, choose "Bearer Token." As the token, type: {{secret_key}}.
+
+## Requests and Responses of the Stripe API
+
+
 
