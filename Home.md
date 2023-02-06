@@ -10,7 +10,7 @@ Stripe is an online payment processing and commerce solution for internet busine
 
 To connect to the Stripe API, you need to connect to https://api.stripe.com base URL. You also need to register for an account at https://stripe.com/.
 
-# How to Authenticate to the Stripe API
+## How to Authenticate to the Stripe API
 
 Log into your Stripe account to get your API key. Go to the top dashboard. In the search box, type in *API keys*. You will see the search result for *Developers > API keys*. Click on it. You will end up in your Stripe profile where you can find your secret key. When you are ready to use it, press the button to reveal your secret key. Then click on the text to copy the key. 
 
