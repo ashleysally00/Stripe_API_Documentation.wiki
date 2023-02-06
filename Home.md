@@ -21,9 +21,7 @@ Note: You will end up inside your Stripe profile.
 1. Press the button to reveal your secret key. 
 2. Click on the text to copy the key. 
 
-## Authentication?
-
-Your personal key authenticates you to Stripe. Use your API key by setting it in the initial setup of Stripe. The Node.JS library will then automatically send this key in each request.
+Your personal key authenticates you to Stripe so you can use the API. The Node.JS library will then automatically send this key in each request.
 
 ## Requests and Responses of the Stripe API
 
