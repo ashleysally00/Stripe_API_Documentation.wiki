@@ -34,7 +34,7 @@ What can one do using the Stripe API?
 As a developer using the Stripe API, you can:
 
  * Check the balance on a credit card
- * Settle disputes
+ * Keep track of your customers' charges
 
 ## Balance
 
@@ -42,7 +42,7 @@ You can use the balance request to find out what balance is available on a credi
 
 Endpoints for this operation:
 
-GET /v1/balance
+``GET /v1/balance``
 
 Response: 
 ```
@@ -74,7 +74,46 @@ const stripe = require('stripe')('sk_test_51MY95dBV6003Txg4A5liOQBp9s4zGhcnTun0F
 
 const balance = await stripe.balance.retrieve();
 ```
+## Customers
 
+Create a customer allows you to keep track of charges belonging to the same customer. 
+
+Endpoints for this operation:
+
+``POST/v1/customers``
+
+Response:
+```
+{
+    "id": "cus_NN4KHkUGthPHUS",
+    "object": "customer",
+    "address": null,
+    "balance": 0,
+    "created": 1676602876,
+    "currency": null,
+    "default_source": null,
+    "delinquent": false,
+    "description": null,
+    "discount": null,
+    "email": null,
+    "invoice_prefix": "D731A4A8",
+    "invoice_settings": {
+        "custom_fields": null,
+        "default_payment_method": null,
+        "footer": null,
+        "rendering_options": null
+    },
+    "livemode": false,
+    "metadata": {},
+    "name": null,
+    "next_invoice_sequence": 1,
+    "phone": null,
+    "preferred_locales": [],
+    "shipping": null,
+    "tax_exempt": "none",
+    "test_clock": null
+}
+```
 ## Responses
 
 The Stripe API returns JSON-encoded responses. Responses will return standard codes.
