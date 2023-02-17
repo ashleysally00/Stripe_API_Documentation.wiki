@@ -4,4 +4,4 @@
 
 [Information Architecture Sitemap](https://github.com/ashleysally00/Information-Architecture-Sitemap/wiki)
 
-[Quick Start Guide Page Numbers in Indesign](https://github.com/ashleysally00/IndesignPageNumbers/wiki)
+[Quick Start Guide to Page Numbers in Indesign](https://github.com/ashleysally00/IndesignPageNumbers/wiki)
