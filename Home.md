@@ -78,7 +78,7 @@ const balance = await stripe.balance.retrieve();
 ```
 ## Customers
 
-Create a customer allows you to keep track of charges belonging to the same customer. 
+You can use the create a customer request to keep track of all the charges belonging to the same customer. 
 
 Endpoints for this operation:
 
