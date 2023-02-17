@@ -36,6 +36,7 @@ As a developer using the Stripe API, you can:
  * Check the balance on a credit card
  * Keep track of your customers' charges
  * List all charges on a credit card
+ * List all events that happen in an account
 
 ## Balance
 
@@ -240,7 +241,66 @@ Response:
     "url": "/v1/charges"
 }
 ```
+## Events
 
+You can use the events request to list all the events that happen in an account. An event is anything that occurs in the account, such as a charge or a failed invoice. 
+
+Endpoints for this operation:
+
+``GET/v1/events``
+```
+{
+    "object": "list",
+    "data": [
+        {
+            "id": "evt_1McKCGBV6003Txg4jQ5vEFkg",
+            "object": "event",
+            "api_version": "2022-11-15",
+            "created": 1676602876,
+            "data": {
+                "object": {
+                    "id": "cus_NN4KHkUGthPHUS",
+                    "object": "customer",
+                    "address": null,
+                    "balance": 0,
+                    "created": 1676602876,
+                    "currency": null,
+                    "default_source": null,
+                    "delinquent": false,
+                    "description": null,
+                    "discount": null,
+                    "email": null,
+                    "invoice_prefix": "D731A4A8",
+                    "invoice_settings": {
+                        "custom_fields": null,
+                        "default_payment_method": null,
+                        "footer": null,
+                        "rendering_options": null
+                    },
+                    "livemode": false,
+                    "metadata": {},
+                    "name": null,
+                    "next_invoice_sequence": 1,
+                    "phone": null,
+                    "preferred_locales": [],
+                    "shipping": null,
+                    "tax_exempt": "none",
+                    "test_clock": null
+                }
+            },
+            "livemode": false,
+            "pending_webhooks": 0,
+            "request": {
+                "id": "req_21ARxwnfM581nK",
+                "idempotency_key": "4d43f1ac-9826-4cc1-86f6-d07108bde084"
+            },
+            "type": "customer.created"
+        }
+    ],
+    "has_more": false,
+    "url": "/v1/events"
+}
+```
 ## Responses
 
 The Stripe API returns JSON-encoded responses. Responses will return standard codes.
